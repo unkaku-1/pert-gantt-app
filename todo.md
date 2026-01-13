@@ -42,3 +42,7 @@
 - [ ] 创建GitHub仓库
 - [ ] 推送代码到GitHub
 - [ ] 编写使用文档和README
+
+## Bug修复
+- [x] 修复react-mermaid2与React 19的兼容性问题
+- [x] 使用原生mermaid库替代react-mermaid2

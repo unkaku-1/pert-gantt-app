@@ -11,7 +11,7 @@ import { Plus, Save, Trash2, ArrowLeft, Calculator, BarChart3 } from "lucide-rea
 import { Link, useRoute } from "wouter";
 import { useState, useEffect } from "react";
 import { toast } from "sonner";
-import Mermaid from "react-mermaid2";
+import MermaidDiagram from "@/components/MermaidDiagram";
 
 interface TaskRow {
   id?: number;
@@ -337,7 +337,7 @@ export default function ProjectDetail() {
                   </CardHeader>
                   <CardContent>
                     <div className="bg-background/50 p-6 rounded-lg overflow-x-auto">
-                      <Mermaid chart={pertResult.mermaidDiagram} />
+                      <MermaidDiagram chart={pertResult.mermaidDiagram} />
                     </div>
                   </CardContent>
                 </Card>
